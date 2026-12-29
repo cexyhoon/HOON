@@ -1,5 +1,5 @@
 {
-  "js": "https://hoon-js-api.onrender.com",
-  "python": "https://hoon-python-api.onrender.com",
+  "js": "https://hoon-js-apis.onrender.com",
+  "python": "https://hoon-python-apis.onrender.com",
   "gtbot": "https://tessa-github-bot.onrender.com"
 }
